@@ -1,0 +1,10 @@
+Visitor country: {visitor_country}
+Visitor email: {visitor_email}
+Knowledge context:
+{context}
+
+{accumulated_leads}
+
+Visitor question: {message}
+
+Respond in JSON:
