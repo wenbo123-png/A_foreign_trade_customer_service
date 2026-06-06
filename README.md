@@ -89,6 +89,9 @@ python app.py --serve
 
 不配置任何 API Key 或设置 `LLM_PROVIDER=mock` 时，自动使用 Mock 规则引擎模式。
 
+### 运行截图
+![运行截图1.png](%E8%BF%90%E8%A1%8C%E6%88%AA%E5%9B%BE/%E8%BF%90%E8%A1%8C%E6%88%AA%E5%9B%BE1.png)
+![运行截图2.png](%E8%BF%90%E8%A1%8C%E6%88%AA%E5%9B%BE/%E8%BF%90%E8%A1%8C%E6%88%AA%E5%9B%BE2.png)
 ## 运行测试
 
 项目包含 **6 个自动化测试文件**，全部可在无网络环境下运行（强制 Mock 模式）。
